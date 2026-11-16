@@ -10,7 +10,7 @@ BEGIN:VEVENT
 SUMMARY:Housing Committee Monthly Meeting
 DTSTART:20261102T230000Z
 DTEND:20261103T010000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:0167261eb4d959f2fcf7@philly-events
 CATEGORIES:dsa
 DESCRIPTION:RSVP here: <a href="https://bit.ly/rsvp-housing-dsa">https://
@@ -24,7 +24,7 @@ BEGIN:VEVENT
 SUMMARY:"The Dispossessed" Book Club: Session #5
 DTSTART:20261103T000000Z
 DTEND:20261103T013000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:a0a5038e33b78d2ce570@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -47,7 +47,7 @@ BEGIN:VEVENT
 SUMMARY:Marxist Reading Group: The ABCs of Communism
 DTSTART:20261104T230000Z
 DTEND:20261105T003000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:00fd259f58d59dcc7bfc@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -74,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:Northwest Philly Candidate Meet-and-Greet Happy Hour
 DTSTART:20261106T220000Z
 DTEND:20261107T000000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:5d8e7ff33e37e63c3378@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -100,7 +100,7 @@ BEGIN:VEVENT
 SUMMARY:Philly DSA New Member 101
 DTSTART:20261108T160000Z
 DTEND:20261108T173000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:6bf2f6d41086e51e132b@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -122,7 +122,7 @@ BEGIN:VEVENT
 SUMMARY:Philly DSA Building Trades Meeting
 DTSTART:20261109T230000Z
 DTEND:20261110T003000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:e05e4269ba5084cee0bd@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -149,7 +149,7 @@ BEGIN:VEVENT
 SUMMARY:Cinema with Comrades Happy Hour + Movie Meetup
 DTSTART:20261109T233000Z
 DTEND:20261110T023000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:f3ca97406c35b8dad66c@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -176,7 +176,7 @@ BEGIN:VEVENT
 SUMMARY:Ecosocialism November Meeting
 DTSTART:20261109T233000Z
 DTEND:20261110T010000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:1cbf319c0b81a800807c@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -193,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:Night School: Imperialism 101
 DTSTART:20261110T000000Z
 DTEND:20261110T013000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:c004436c3a452dd8b6a1@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -216,7 +216,7 @@ BEGIN:VEVENT
 SUMMARY:Member Engagement Committee Meeting
 DTSTART:20261111T000000Z
 DTEND:20261111T013000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:9d63674225e91b874fe9@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -239,7 +239,7 @@ BEGIN:VEVENT
 SUMMARY:“The Dispossessed” Book Club: Session #6
 DTSTART:20261111T000000Z
 DTEND:20261111T013000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:951295d778df186d111c@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -264,7 +264,7 @@ BEGIN:VEVENT
 SUMMARY:Chesco electoral committee interest meeting
 DTSTART:20261112T000000Z
 DTEND:20261112T013000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:4a97b36b70534248b4a7@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -283,7 +283,7 @@ BEGIN:VEVENT
 SUMMARY:Socialism 101
 DTSTART:20261112T233000Z
 DTEND:20261113T010000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:378c4272f671dd849519@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -300,7 +300,7 @@ BEGIN:VEVENT
 SUMMARY:International Solidarity Committee New Member Orientation
 DTSTART:20261113T000000Z
 DTEND:20261113T010000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:68e6d625fcb9caffbab4@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -318,7 +318,7 @@ BEGIN:VEVENT
 SUMMARY:Philly DSA Healthcare Workers Meetup
 DTSTART:20261114T000000Z
 DTEND:20261114T013000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:fa8f4273d1da517837bd@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -345,7 +345,7 @@ BEGIN:VEVENT
 SUMMARY:When ICE Melts Film Screening
 DTSTART:20261114T000000Z
 DTEND:20261114T013000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:984d520a14390cccf5dc@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -367,7 +367,7 @@ BEGIN:VEVENT
 SUMMARY:DSA Family Hike
 DTSTART:20261114T160000Z
 DTEND:20261114T180000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:8ae5f7502a8dbd288d8d@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -387,7 +387,7 @@ BEGIN:VEVENT
 SUMMARY:Political Education Committee Meeting
 DTSTART:20261114T173000Z
 DTEND:20261114T190000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:9883e6a37a00b0b3e345@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -404,7 +404,7 @@ BEGIN:VEVENT
 SUMMARY:City Camp Philly
 DTSTART:20261115T140000Z
 DTEND:20261115T210000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:7ed725f61efe3bcf1ea2@philly-events
 CATEGORIES:dsa
 DESCRIPTION:Source: Philly DSA\nhttps://www.phillydsa.org/events
@@ -417,7 +417,7 @@ BEGIN:VEVENT
 SUMMARY:Huge DSA Canvass Launch
 DTSTART:20261115T160000Z
 DTEND:20261115T190000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:a9da0e06ea1ec5763164@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<p>Philly DSA is undertaking an unprecedented effort to elect 
@@ -438,7 +438,7 @@ BEGIN:VEVENT
 SUMMARY:Philly DSA STEM Workers Meeting
 DTSTART:20261115T190000Z
 DTEND:20261115T203000Z
-DTSTAMP:20261109T014705Z
+DTSTAMP:20261116T021505Z
 UID:bba16b7d7967f98f3f2c@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -456,6 +456,314 @@ DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
   welcome to attend!</p>\nSource: Philly DSA\nhttps://www.phillydsa.org/eve
  nts
 LOCATION:Haraz Coffee House\, 3421 Chestnut St\, Philadelphia\, PA 19104
+TRANSP:TRANSPARENT
+URL:https://www.phillydsa.org/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Program Commission Meeting
+DTSTART:20261116T230000Z
+DTEND:20261117T010000Z
+DTSTAMP:20261116T021505Z
+UID:30f149b38c4a3e03194c@philly-events
+CATEGORIES:dsa
+DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
+ "https://actionnetwork.org/events/program-commission-meeting-2">https://ac
+ tionnetwork.org/events/program-commission-meeting-2</a></p>\n    \n    <h5
+ ><strong>Description:</strong></h5>\n    <p>Program Commission Online Meet
+ ing</p>\nSource: Philly DSA\nhttps://www.phillydsa.org/events
+TRANSP:TRANSPARENT
+URL:https://www.phillydsa.org/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:“The Dispossessed” Book Club: Session #7
+DTSTART:20261117T000000Z
+DTEND:20261117T013000Z
+DTSTAMP:20261116T021505Z
+UID:0411c5fda848245cc2c2@philly-events
+CATEGORIES:dsa
+DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
+ "https://actionnetwork.org/events/the-dispossessed-book-club-session-7">ht
+ tps://actionnetwork.org/events/the-dispossessed-book-club-session-7</a></p
+ >\n    \n    <h5><strong>Description:</strong></h5>\n    <p>Join Philly DS
+ A for an exploration of the anarchist philosophy through the Science Ficti
+ on Novel <em>The Dispossessed </em>By Ursula K. Le Guin. Join to discuss\,
+  understand\, and critique anarchist philosophy by examining an imagined e
+ xample of what such a society could look like through virtual discussion.<
+ /p><p>This is a <strong>theory light</strong><strong><em> </em></strong><s
+ trong>reading group</strong>\, anarchist theory will be examined as option
+ al supplements\, but any reading beyond the novel will be done together du
+ ring the session.</p><p>This session will cover Chapters 11-12 and discuss
+ ion of <a href="https://theanarchistlibrary.org/library/emma-goldman-anarc
+ hism-and-other-essays#toc3"><em>Anarchism and Other Essays\nSource: Philly
+  DSA\nhttps://www.phillydsa.org/events
+TRANSP:TRANSPARENT
+URL:https://www.phillydsa.org/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Philly DSA New Member Social
+DTSTART:20261117T230000Z
+DTEND:20261118T013000Z
+DTSTAMP:20261116T021505Z
+UID:8e1f11dd843a78d508f2@philly-events
+CATEGORIES:dsa
+DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
+ "https://actionnetwork.org/events/philly-dsa-new-member-social-3">https://
+ actionnetwork.org/events/philly-dsa-new-member-social-3</a></p>\n    \n   
+  <h5><strong>Description:</strong></h5>\n    <p>If you're a new member of 
+ Philly DSA (or thinking about joining Philly DSA) come to our New Member S
+ ocial at Nikki Lopez on South Street!<br>Come meet your fellow new members
+  in person\, <em>and</em> chat with some current members who will be there
+  to tell you what's going on in their favorite committees and how you can 
+ get involved!</p>\nSource: Philly DSA\nhttps://www.phillydsa.org/events
+LOCATION:Nikki Lopez\, 304 South St\, Philadelphia\, PA 19147
+TRANSP:TRANSPARENT
+URL:https://www.phillydsa.org/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ISC November Monthly Meeting
+DTSTART:20261118T000000Z
+DTEND:20261118T013000Z
+DTSTAMP:20261116T021505Z
+UID:4ee08eb692dbd2b748d3@philly-events
+CATEGORIES:dsa
+DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
+ "https://actionnetwork.org/events/isc-november-monthly-meeting">https://ac
+ tionnetwork.org/events/isc-november-monthly-meeting</a></p>\n    \n    <h5
+ ><strong>Description:</strong></h5>\n    <p>Join the International Solidar
+ ity Committee for their monthly meeting. This is a great opportunity for n
+ ew members and existing members to get plugged into the ongoing campaigns 
+ of the International Solidarity Committee. In person meeting location will
+  be upon RSVP.</p>\nSource: Philly DSA\nhttps://www.phillydsa.org/events
+LOCATION:Location shared Upon RSVP\, Location Shared Upon RSVP\, Philadelp
+ hia\, PA 19104
+TRANSP:TRANSPARENT
+URL:https://www.phillydsa.org/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Art & Design Team Mixer
+DTSTART:20261118T230000Z
+DTEND:20261119T003000Z
+DTSTAMP:20261116T021505Z
+UID:658232f6eabc10d8af6d@philly-events
+CATEGORIES:dsa
+DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
+ "https://actionnetwork.org/events/art-design-team-mixer">https://actionnet
+ work.org/events/art-design-team-mixer</a></p>\n    \n    <h5><strong>Descr
+ iption:</strong></h5>\n    <p>Join the new Philly DSA Art & Design team fo
+ r a mixer at Tattooed Mom’s. Meet fellow creatives for a chat over cockt
+ ails (or mocktails!)</p>\nSource: Philly DSA\nhttps://www.phillydsa.org/ev
+ ents
+LOCATION:Tattooed Mom’s\, 503 South Street\, Philadelphia \, PA 19147
+TRANSP:TRANSPARENT
+URL:https://www.phillydsa.org/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ChesCo Branch General Meeting
+DTSTART:20261119T000000Z
+DTEND:20261119T013000Z
+DTSTAMP:20261116T021505Z
+UID:32628403faf742ae3e07@philly-events
+CATEGORIES:dsa
+DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
+ "https://actionnetwork.org/events/chesco-branch-general-meeting-10">https:
+ //actionnetwork.org/events/chesco-branch-general-meeting-10</a></p>\n    
+ \n    <h5><strong>Description:</strong></h5>\n    <p>Join the Chesco Branc
+ h for it’s monthly virtual meeting to discuss new and ongoing activities
+  and campaigns in Chester County. All are welcome. See you there\, comrade
+ s.</p><div><br></div><div>See you there\, comrade </div>\nSource: Philly D
+ SA\nhttps://www.phillydsa.org/events
+TRANSP:TRANSPARENT
+URL:https://www.phillydsa.org/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Big Tent: Navigating Different Political Perspectives in DSA
+DTSTART:20261119T000000Z
+DTEND:20261119T013000Z
+DTSTAMP:20261116T021505Z
+UID:9fb25260adee251694fd@philly-events
+CATEGORIES:dsa
+DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
+ "https://actionnetwork.org/events/the-big-tent-navigating-different-politi
+ cal-perspectives-in-dsa">https://actionnetwork.org/events/the-big-tent-nav
+ igating-different-political-perspectives-in-dsa</a></p>\n    \n    <h5><st
+ rong>Description:</strong></h5>\n    <p>DSA is often called a "big tent\,"
+  referring to the wide range of views that our members hold. Our organizat
+ ion is united in our fight to empower the working class against the capita
+ lists and to build a socialist world. But our members hold different visio
+ ns about how to get there and how to prioritize our different political ef
+ forts in the face of finite resources. <br>This virtual session explores t
+ he nature of DSA's "big tent." We will discuss how different perspectives 
+ in DSA help us practice principled democracy with real stakes. We will dis
+ cuss the core commitments of our National Program that hold up the big ten
+ t. We'll also discuss the controversial questions that \nSource: Philly DS
+ A\nhttps://www.phillydsa.org/events
+TRANSP:TRANSPARENT
+URL:https://www.phillydsa.org/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:November Labor Committee Open Meeting
+DTSTART:20261119T230000Z
+DTEND:20261120T010000Z
+DTSTAMP:20261116T021505Z
+UID:1f0afcef068678603a95@philly-events
+CATEGORIES:dsa
+DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
+ "https://actionnetwork.org/events/november-labor-committee-open-meeting">h
+ ttps://actionnetwork.org/events/november-labor-committee-open-meeting</a><
+ /p>\n    \n    <h5><strong>Description:</strong></h5>\n    <p>Join us for 
+ our November open meeting of the Philly DSA Labor Committee! We will discu
+ ss workplace organizing and our ongoing projects to support the socialist 
+ labor movement in Philly.</p>\nSource: Philly DSA\nhttps://www.phillydsa.o
+ rg/events
+LOCATION:Workers United\, 22 S 22nd st\, Philadelphia\, PA 19103
+TRANSP:TRANSPARENT
+URL:https://www.phillydsa.org/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Trans Rights and Bodily Autonomy Meeting
+DTSTART:20261120T000000Z
+DTEND:20261120T010000Z
+DTSTAMP:20261116T021505Z
+UID:7b5edaddcdbd9f00b2a1@philly-events
+CATEGORIES:dsa
+DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
+ "https://actionnetwork.org/events/trans-rights-and-bodily-autonomy-meeting
+ -11">https://actionnetwork.org/events/trans-rights-and-bodily-autonomy-mee
+ ting-11</a></p>\n    \n    <h5><strong>Description:</strong></h5>\n    <p>
+ Join the trans rights and bodily autonomy working group for our monthly me
+ eting! We will be checking in with ongoing projects\, discussing new proje
+ cts\, and more!</p>\nSource: Philly DSA\nhttps://www.phillydsa.org/events
+TRANSP:TRANSPARENT
+URL:https://www.phillydsa.org/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fishtown Neighborhood Social
+DTSTART:20261120T220000Z
+DTEND:20261120T233000Z
+DTSTAMP:20261116T021505Z
+UID:5efa86bdcf42282ebfa3@philly-events
+CATEGORIES:dsa
+DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
+ "https://actionnetwork.org/events/fishtown-neighborhood-social-2">https://
+ actionnetwork.org/events/fishtown-neighborhood-social-2</a></p>\n    \n   
+  <h5><strong>Description:</strong></h5>\n    <p>This is a very casual\, lo
+ w-stakes event for DSA members and those who are DSA-curious to meet\, get
+  to know their Fishtown neighbors\, and see what the Fishtown DSA comrades
+  are up to. If you're brand new to the DSA\, been a member for years\, or 
+ just want to meet your neighbors in Fishtown\, then this event is for you!
+ <br>Don't forget to bring and rock your DSA swag!</p>\nSource: Philly DSA
+ \nhttps://www.phillydsa.org/events
+LOCATION:Meyers Brewery\, 436 E Girard Ave\, Philadelphia\, PA 19125
+TRANSP:TRANSPARENT
+URL:https://www.phillydsa.org/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:No Billionaires Burlesque!
+DTSTART:20261121T000000Z
+DTEND:20261121T020000Z
+DTSTAMP:20261116T021505Z
+UID:6d54f915dca57fcf09b5@philly-events
+CATEGORIES:dsa
+DESCRIPTION:<p><span><span></span></span></p><h5><strong>More Info and RSV
+ P:</strong></h5>    <p><a href="https://actionnetwork.org/events/no-billio
+ naires-burlesque?source=direct_link&amp\;">https://actionnetwork.org/event
+ s/no-billionaires-burlesque?source=direct_link&amp\;</a></p>        <h5><s
+ trong>Description:</strong></h5><p></p><p>NO BILLIONAIRES BURLESQUE<br>A F
+ undraiser show for Philly and BuxMont DSA</p><p><br>Hate Capitalism? Love 
+ Debauchery? Then come out Friday November 20th for our first ever burlesqu
+ e fundraiser show to help support the Philly DSA chapter and its suburban 
+ BuxMont branch!<br>This evening will include burlesque performances\, musi
+ c\, dancing\, and more while helping to get the word out about the aboliti
+ onist\, pro-labor\, and anti-capitalist work of DSA.  Enjoy political paro
+ dy and satire at it's finest while helping to topple the bourgeoisie!  <b
+ r><br>Doors and 6\, Show at 7pm.  21+ event. <br>Tickets: $20 general admi
+ ssion\, a $25 Comrade level ticket gets you entry and a 'tha\nSource: Phil
+ ly DSA\nhttps://www.phillydsa.org/events
+LOCATION:1320 Chancellor St\, Philadelphia\, PA 19107 US
+TRANSP:TRANSPARENT
+URL:https://www.phillydsa.org/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hispanohablantes of DSA
+DTSTART:20261121T170000Z
+DTEND:20261121T190000Z
+DTSTAMP:20261116T021505Z
+UID:594d9652539f735e4959@philly-events
+CATEGORIES:dsa
+DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
+ "https://actionnetwork.org/events/hispanohablantes-of-dsa">https://actionn
+ etwork.org/events/hispanohablantes-of-dsa</a></p>\n    \n    <h5><strong>D
+ escription:</strong></h5>\n    <p>Hola camaradas!! Our last casual meet up
+  of the year will be this Saturday November 21st at Ultimo Coffee in South
+  Philly. All levels are welcomed! Nos vemos!</p><p>In solidarity\,</p><p>P
+ amela Wilson</p>\nSource: Philly DSA\nhttps://www.phillydsa.org/events
+LOCATION:Ultimo Coffee\, 1900 S 15th St\, Philadelphia\, PA 19145
+TRANSP:TRANSPARENT
+URL:https://www.phillydsa.org/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:South Philly DSA Meetup
+DTSTART:20261121T200000Z
+DTEND:20261121T230000Z
+DTSTAMP:20261116T021505Z
+UID:6b2e51dfe0f51bc36978@philly-events
+CATEGORIES:dsa
+DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
+ "https://actionnetwork.org/events/south-philly-dsa-meetup-4">https://actio
+ nnetwork.org/events/south-philly-dsa-meetup-4</a></p>\n    \n    <h5><stro
+ ng>Description:</strong></h5>\n    <h2>Our next South Philly DSA meetup! 
+ \n</h2>\n<p>Help build your Philly community! This is a very casual\, low-
+ stakes event for DSA members and those who are DSA-curious to meet and get
+  to know their South Philly neighbors\, and see what your South Philly DSA
+  comrades are up to. If you're brand new to the DSA\, been a member for ye
+ ars\, or just want to meet your neighbors in South Philly\, then this even
+ t is for you!\n</p>\n<p>Don't forget to bring and rock your DSA swag! Hats
+  and T-shirts will be for sale.\n</p>\n<p>They serve food so no outside fo
+ od or beverage is permitted. This venue is all ages during this time.\n</p
+ >Other DSA neighborhood meetups are being formed now. If you want to host 
+ a DSA neighborhood meetup in your neighborhood\, reach out to me or \nSour
+ ce: Philly DSA\nhttps://www.phillydsa.org/events
+LOCATION:Dock Street Brewery\, 2118 Washington Avenue\, Philadelphia\, PA 
+ 19146
+TRANSP:TRANSPARENT
+URL:https://www.phillydsa.org/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chesco Community Cleanup
+DTSTART:20261122T153000Z
+DTEND:20261122T170000Z
+DTSTAMP:20261116T021505Z
+UID:d2f6643c607b74418da9@philly-events
+CATEGORIES:dsa
+DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
+ "https://actionnetwork.org/events/chesco-community-cleanup-4">https://acti
+ onnetwork.org/events/chesco-community-cleanup-4</a></p>\n    \n    <h5><st
+ rong>Description:</strong></h5>\n    <p>Join Chester County DSA for our ne
+ xt Community Clean Up Day! This time\, we'll be cleaning up in Phoenixvill
+ e! This is a great chance to get to know some of our comrades and make a d
+ irect impact on our community! We'll be meeting up at 10:30 a.m. at the Re
+ servoir Park. Stick around afterwards to grab a bite together!</p>\nSource
+ : Philly DSA\nhttps://www.phillydsa.org/events
+LOCATION:Reservoir Park\, 601 Franklin Ave\, Phoenixville\, PA 19460
+TRANSP:TRANSPARENT
+URL:https://www.phillydsa.org/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Education Justice Committee November Meeting
+DTSTART:20261122T170000Z
+DTEND:20261122T190000Z
+DTSTAMP:20261116T021505Z
+UID:27b4a69db923711802ff@philly-events
+CATEGORIES:dsa
+DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
+ "https://actionnetwork.org/events/education-justice-committee-november-mee
+ ting">https://actionnetwork.org/events/education-justice-committee-novembe
+ r-meeting</a></p>\n    \n    <h5><strong>Description:</strong></h5>\n    <
+ p>Come join the Education Justice Committee as we launch our campaign to f
+ und our schools and learn more about how our schools are funded.</p>\nSour
+ ce: Philly DSA\nhttps://www.phillydsa.org/events
+LOCATION:Iris' Home\, Near 48th and Baltimore (Address Upon RSVP)\, Philad
+ elphia\, PA 19143
 TRANSP:TRANSPARENT
 URL:https://www.phillydsa.org/events
 END:VEVENT

@@ -1,123 +1,129 @@
-# Philly week of Nov 9–15, 2026
+# Philly week of Nov 16–22, 2026
 
-_Generated Sun Nov 8, 8:47 PM · 42 events_
+_Generated Sun Nov 15, 9:15 PM · 41 events_
 
 Calendar feeds: [everything](https://maxsg.github.io/philly-events/calendar.ics) · [literary](https://maxsg.github.io/philly-events/feeds/literary.ics) · [comedy](https://maxsg.github.io/philly-events/feeds/comedy.ics) · [open-mic](https://maxsg.github.io/philly-events/feeds/open-mic.ics) · [chess](https://maxsg.github.io/philly-events/feeds/chess.ics) · [food](https://maxsg.github.io/philly-events/feeds/food.ics) · [film](https://maxsg.github.io/philly-events/feeds/film.ics) · [dsa](https://maxsg.github.io/philly-events/feeds/dsa.ics) · [politics](https://maxsg.github.io/philly-events/feeds/politics.ics) · [arts](https://maxsg.github.io/philly-events/feeds/arts.ics) · [other](https://maxsg.github.io/philly-events/feeds/other.ics)
 
-## Monday, Nov 9
+## Monday, Nov 16
 
-- **6 PM** · [Philly DSA Building Trades Meeting](https://www.phillydsa.org/events) — The Pub on Passyunk East · _dsa_  
+- **6 PM** · [Program Commission Meeting](https://www.phillydsa.org/events) · _dsa_  
   <h5><strong>More Info and RSVP:</strong></h5>
-    <p><a href="https://actionnetwork.org/events/philly-dsa-building-trades-meeting">https://actionnetwork.org/events/philly-dsa-building-trades-meeting</a></p>
+    <p><a href="https://actionnetwork.org/events/program-commission-meeting-2">https://actionnetwork.org/events/program-commission-meeting-2</a></p>
     
     <h5><strong>Description:</strong></h5>
-    <p>Do you work in Philadelphia’s building trades? Are you a socialist, or just someone who thinks the system isn’t working for us? Join us November 9th starting at 6 PM at the Pub on Passyunk East, for an open-ended discussion on the relationship between our politics and our work. We will review recent unions' contract battles and the landscape of orgnanization within the trades generally. What is necessary for us to fight back and demand more, and how do we get there?</p><div><p>This event is organized by the Labor Committee of the Philadelphia Democratic Socialists of America, but any curious building trades workers are welcome to attend!</p></div><div></div><div><div><div><div><div><div></div></div></div></div></div></div>
-- **6:30 PM** · [Cinema with Comrades Happy Hour + Movie Meetup](https://www.phillydsa.org/events) — PFS Bourse Movie Theater · _dsa_  
+    <p>Program Commission Online Meeting</p>
+- **7 PM** · [“The Dispossessed” Book Club: Session #7](https://www.phillydsa.org/events) · _dsa_  
   <h5><strong>More Info and RSVP:</strong></h5>
-    <p><a href="https://actionnetwork.org/events/cinema-with-comrades-happy-hour-movie-meetup-7">https://actionnetwork.org/events/cinema-with-comrades-happy-hour-movie-meetup-7</a></p>
+    <p><a href="https://actionnetwork.org/events/the-dispossessed-book-club-session-7">https://actionnetwork.org/events/the-dispossessed-book-club-session-7</a></p>
     
     <h5><strong>Description:</strong></h5>
-    <p>Are you a new DSA member looking to get started? Are you an experienced organizer who recently moved to Philly? Do you want to meet some local comrades and enjoy a great movie?</p><p>Join us for Cinema with Comrades meetup + Happy Hour to chat with new friends!</p><p>Casual, small-group gathering to see a movie, get to know each other, grab drinks, and explore how you can get involved in DSA. All are welcome, even if you’re not a member yet!</p><p><strong>6:30pm </strong>Wild Horse Nine (<a href="https://www.youtube.com/watch?v=kqxuamKxRTo">Watch Trailer</a>) at <a href="https://maps.app.goo.gl/kL4zYsAV87ew8gjv6">PFS Bourse</a></p><p><strong>8:45pm</strong> Happy Hour at <a href="https://maps.app.goo.gl/r
-- **6:30 PM** · [Ecosocialism November Meeting](https://www.phillydsa.org/events) — Jeff's Building · _dsa_  
-  <h5><strong>More Info and RSVP:</strong></h5>
-    <p><a href="https://actionnetwork.org/events/ecosocialism-november-meeting">https://actionnetwork.org/events/ecosocialism-november-meeting</a></p>
-    
-    <h5><strong>Description:</strong></h5>
-    <p>Join us to hear about updates on our campaigns, brainstorm new ideas, and get to know our new members</p>
-- **7 PM** · [Night School: Imperialism 101](https://www.phillydsa.org/events) — The People's Headquarters (PHQ) · _dsa_  
-  <h5><strong>More Info and RSVP:</strong></h5>
-    <p><a href="https://actionnetwork.org/events/night-school-imperialism-101">https://actionnetwork.org/events/night-school-imperialism-101</a></p>
-    
-    <h5><strong>Description:</strong></h5>
-    <p>"Imperialism is the highest stage of capitalism." V. Lenin</p><p>This session will provide an introduction to the broader ideas of imperialism, national domination, and what colonialism looks like in the 21st century.<font> We'll also explore the role socialist countries play in the anti-imperialist struggle and look at how peoples across history and around the globe have used resistance and rebellion to fight back. </font></p>
+    <p>Join Philly DSA for an exploration of the anarchist philosophy through the Science Fiction Novel <em>The Dispossessed </em>By Ursula K. Le Guin. Join to discuss, understand, and critique anarchist philosophy by examining an imagined example of what such a society could look like through virtual discussion.</p><p>This is a <strong>theory light</strong><strong><em> </em></strong><strong>reading group</strong>, anarchist theory will be examined as optional supplements, but any reading beyond the novel will be done together during the session.</p><p>This session will cover Chapters 11-12 and discussion of <a href="https://theanarchistlibrary.org/library/emma-goldman-anarchism-and-other-essays#toc3"><em>Anarchism and Other Essays
 - **Open mics:** 4:45 PM Punch Line Philly, 6 PM Infusion Lounge - Philly's Best Cocktails, Hookahs & Cigars, 7 PM North Third, 8:30 PM 254, 9 PM Saint Lazarus Bar
 
-## Tuesday, Nov 10
+## Tuesday, Nov 17
 
-- **7 PM** · [Member Engagement Committee Meeting](https://www.phillydsa.org/events) · _dsa_  
+- **6 PM** · [Philly DSA New Member Social](https://www.phillydsa.org/events) — Nikki Lopez · _dsa_  
   <h5><strong>More Info and RSVP:</strong></h5>
-    <p><a href="https://actionnetwork.org/events/member-engagement-committee-meeting-62">https://actionnetwork.org/events/member-engagement-committee-meeting-62</a></p>
+    <p><a href="https://actionnetwork.org/events/philly-dsa-new-member-social-3">https://actionnetwork.org/events/philly-dsa-new-member-social-3</a></p>
     
     <h5><strong>Description:</strong></h5>
-    <p>Does it make you smile to put on fun events for comrades, welcome in new friendly faces, and help educate, organize, and energize our chapter? Then member engagement is the place for you to get involved! We have ways to jump in for every level of interest and capacity.</p><p>Join us our our monthly meeting. You can help us work on several exciting term projects, including planning our monthly socials, a new 201 series on to develop chapter membership, and fundraiser and membership drives, or propose your own new idea to help grow our chapter!</p>
-- **7 PM** · [“The Dispossessed” Book Club: Session #6](https://www.phillydsa.org/events) · _dsa_  
+    <p>If you're a new member of Philly DSA (or thinking about joining Philly DSA) come to our New Member Social at Nikki Lopez on South Street!<br>Come meet your fellow new members in person, <em>and</em> chat with some current members who will be there to tell you what's going on in their favorite committees and how you can get involved!</p>
+- **7 PM** · [ISC November Monthly Meeting](https://www.phillydsa.org/events) — Location shared Upon RSVP · _dsa_  
   <h5><strong>More Info and RSVP:</strong></h5>
-    <p><a href="https://actionnetwork.org/events/the-dispossessed-book-club-session-6">https://actionnetwork.org/events/the-dispossessed-book-club-session-6</a></p>
+    <p><a href="https://actionnetwork.org/events/isc-november-monthly-meeting">https://actionnetwork.org/events/isc-november-monthly-meeting</a></p>
     
     <h5><strong>Description:</strong></h5>
-    <p>Join Philly DSA for an exploration of the anarchist philosophy through the Science Fiction Novel <em>The Dispossessed </em>By Ursula K. Le Guin. Join to discuss, understand, and critique anarchist philosophy by examining an imagined example of what such a society could look like through virtual discussion.</p><p>This is a <strong>theory light</strong><strong><em> </em></strong><strong>reading group</strong>, anarchist theory will be examined as optional supplements, but any reading beyond the novel will be done together during the session.</p><p>This session will cover Chapters 9-10 and discussion of <a href="https://theanarchistlibrary.org/library/arnold-roller-the-social-general-strike#toc2"><em>The Social General Strike</
+    <p>Join the International Solidarity Committee for their monthly meeting. This is a great opportunity for new members and existing members to get plugged into the ongoing campaigns of the International Solidarity Committee. In person meeting location will be upon RSVP.</p>
 - **Open mics:** 7 PM Ortlieb's, 7:30 PM Helium Comedy Club, 8 PM Sweeney’s Station Saloon, 9 PM Time, 10:30 PM 2 Street Pub
 
-## Wednesday, Nov 11
+## Wednesday, Nov 18
 
-- **6 PM** · Chess at Rittenhouse Square — Rittenhouse Square · _chess_
-- **7 PM** · [Chesco electoral committee interest meeting](https://www.phillydsa.org/events) · _dsa_  
+- **6 PM** · [Art & Design Team Mixer](https://www.phillydsa.org/events) — Tattooed Mom’s · _dsa_  
   <h5><strong>More Info and RSVP:</strong></h5>
-    <p><a href="https://actionnetwork.org/events/chesco-electoral-committee-interest-meeting-3">https://actionnetwork.org/events/chesco-electoral-committee-interest-meeting-3</a></p>
+    <p><a href="https://actionnetwork.org/events/art-design-team-mixer">https://actionnetwork.org/events/art-design-team-mixer</a></p>
     
     <h5><strong>Description:</strong></h5>
-    <p>Comrades! This is our last meeting for the Chesco Electoral Committee interest meeting. We'll be reviewing the draft resolution and hammering out any other details before we vote to create our electoral committee at our first in-person Chesco branch local convention! We can't wait.</p>
+    <p>Join the new Philly DSA Art & Design team for a mixer at Tattooed Mom’s. Meet fellow creatives for a chat over cocktails (or mocktails!)</p>
+- **6 PM** · Chess at Rittenhouse Square — Rittenhouse Square · _chess_
+- **7 PM** · [ChesCo Branch General Meeting](https://www.phillydsa.org/events) · _dsa_  
+  <h5><strong>More Info and RSVP:</strong></h5>
+    <p><a href="https://actionnetwork.org/events/chesco-branch-general-meeting-10">https://actionnetwork.org/events/chesco-branch-general-meeting-10</a></p>
+    
+    <h5><strong>Description:</strong></h5>
+    <p>Join the Chesco Branch for it’s monthly virtual meeting to discuss new and ongoing activities and campaigns in Chester County. All are welcome. See you there, comrades.</p><div><br></div><div>See you there, comrade </div>
+- **7 PM** · [The Big Tent: Navigating Different Political Perspectives in DSA](https://www.phillydsa.org/events) · _dsa_  
+  <h5><strong>More Info and RSVP:</strong></h5>
+    <p><a href="https://actionnetwork.org/events/the-big-tent-navigating-different-political-perspectives-in-dsa">https://actionnetwork.org/events/the-big-tent-navigating-different-political-perspectives-in-dsa</a></p>
+    
+    <h5><strong>Description:</strong></h5>
+    <p>DSA is often called a "big tent," referring to the wide range of views that our members hold. Our organization is united in our fight to empower the working class against the capitalists and to build a socialist world. But our members hold different visions about how to get there and how to prioritize our different political efforts in the face of finite resources. <br>This virtual session explores the nature of DSA's "big tent." We will discuss how different perspectives in DSA help us practice principled democracy with real stakes. We will discuss the core commitments of our National Program that hold up the big tent. We'll also discuss the controversial questions that 
 - **Open mics:** 4 PM Love Now Media HQ, 7 PM Cookie's Place, 7:30 PM Club 624, 8 PM Paddy Whacks, 8 PM SouthHouse, 8 PM Stir Lounge, 9 PM Watutsi Pub
 
-## Thursday, Nov 12
+## Thursday, Nov 19
 
-- **6:30 PM** · [Socialism 101](https://www.phillydsa.org/events) · _dsa_  
+- **6 PM** · [November Labor Committee Open Meeting](https://www.phillydsa.org/events) — Workers United · _dsa_  
   <h5><strong>More Info and RSVP:</strong></h5>
-    <p><a href="https://actionnetwork.org/events/socialism-101-91">https://actionnetwork.org/events/socialism-101-91</a></p>
+    <p><a href="https://actionnetwork.org/events/november-labor-committee-open-meeting">https://actionnetwork.org/events/november-labor-committee-open-meeting</a></p>
     
     <h5><strong>Description:</strong></h5>
-    <p>Interested in socialism but unsure where to start? Come and talk about what a better world would look like and how we can build it!</p><p>Meeting link will be provided after RSVP.</p>
-- **7 PM** · [International Solidarity Committee New Member Orientation](https://www.phillydsa.org/events) · _dsa_  
+    <p>Join us for our November open meeting of the Philly DSA Labor Committee! We will discuss workplace organizing and our ongoing projects to support the socialist labor movement in Philly.</p>
+- **7 PM** · [Trans Rights and Bodily Autonomy Meeting](https://www.phillydsa.org/events) · _dsa_  
   <h5><strong>More Info and RSVP:</strong></h5>
-    <p><a href="https://actionnetwork.org/events/international-solidarity-committee-new-member-orientation-2">https://actionnetwork.org/events/international-solidarity-committee-new-member-orientation-2</a></p>
+    <p><a href="https://actionnetwork.org/events/trans-rights-and-bodily-autonomy-meeting-11">https://actionnetwork.org/events/trans-rights-and-bodily-autonomy-meeting-11</a></p>
     
     <h5><strong>Description:</strong></h5>
-    <p>Join the International Solidarity Committee to learn more about the committee, how it fits into Philadelphia DSA, the campaigns/sub-committees and how to get involved in the work of ISC.</p>
+    <p>Join the trans rights and bodily autonomy working group for our monthly meeting! We will be checking in with ongoing projects, discussing new projects, and more!</p>
 - **Open mics:** 7 PM Gojjo, 7 PM The Monkey Club, 9 PM McGillin's Olde Ale House, 10 PM Moonshine Philly
 
-## Friday, Nov 13
+## Friday, Nov 20
 
-- **7 PM** · [Philly DSA Healthcare Workers Meetup](https://www.phillydsa.org/events) — MOTW Coffee and Pastries · _dsa_  
+- **5 PM** · [Fishtown Neighborhood Social](https://www.phillydsa.org/events) — Meyers Brewery · _dsa_  
   <h5><strong>More Info and RSVP:</strong></h5>
-    <p><a href="https://actionnetwork.org/events/philly-dsa-healthcare-workers-meetup">https://actionnetwork.org/events/philly-dsa-healthcare-workers-meetup</a></p>
+    <p><a href="https://actionnetwork.org/events/fishtown-neighborhood-social-2">https://actionnetwork.org/events/fishtown-neighborhood-social-2</a></p>
     
     <h5><strong>Description:</strong></h5>
-    <p>Do you work in Philadelphia’s healthcare industry? Are you a socialist, or just someone who thinks the system isn’t working for us and our patients? Join us November 13th starting at 7 PM at MOTW Coffee and Pastries, for an open-ended discussion on the relationship between our politics and our work. We will review recent nurses' contract battles before a discussion on perspectives for healthcare fights going forward with the Medicaid cuts hanging over our heads. What is necessary for us to fight back and demand more, and how do we get there?</p><p>This event is organized by the Labor Committee of the Philadelphia Democratic Socialists of America, but any curious healthcare professionals are welcome to attend!</p>
-- **7 PM** · [When ICE Melts Film Screening](https://www.phillydsa.org/events) — Calvary United Methodist Church · _dsa_  
-  <h5><strong>More Info and RSVP:</strong></h5>
-    <p><a href="https://actionnetwork.org/events/when-ice-melts-film-screening">https://actionnetwork.org/events/when-ice-melts-film-screening</a></p>
-    
-    <h5><strong>Description:</strong></h5>
-    <p><strong>Join us for the Philadelphia premiere of When ICE Melts - a documentary about the heroic resistance to operation metro surge by the people of Minnesota.</strong></p><p>This event will raise funds for the <strong>Minnesota 15</strong>, who are all facing years in prison for exercising their rights and defending their neighbors from ICE. Free entry, donate if you can.<span></span></p>
+    <p>This is a very casual, low-stakes event for DSA members and those who are DSA-curious to meet, get to know their Fishtown neighbors, and see what the Fishtown DSA comrades are up to. If you're brand new to the DSA, been a member for years, or just want to meet your neighbors in Fishtown, then this event is for you!<br>Don't forget to bring and rock your DSA swag!</p>
+- **7 PM** · [No Billionaires Burlesque!](https://www.phillydsa.org/events) — 1320 Chancellor St · _dsa_  
+  <p><span><span></span></span></p><h5><strong>More Info and RSVP:</strong></h5>    <p><a href="https://actionnetwork.org/events/no-billionaires-burlesque?source=direct_link&amp;">https://actionnetwork.org/events/no-billionaires-burlesque?source=direct_link&amp;</a></p>        <h5><strong>Description:</strong></h5><p></p><p>NO BILLIONAIRES BURLESQUE<br>A Fundraiser show for Philly and BuxMont DSA</p><p><br>Hate Capitalism? Love Debauchery? Then come out Friday November 20th for our first ever burlesque fundraiser show to help support the Philly DSA chapter and its suburban BuxMont branch!<br>This evening will include burlesque performances, music, dancing, and more while helping to get the word out about the abolitionist, pro-labor, and anti-capitalist work of DSA.  Enjoy political parody and satire at it's finest while helping to topple the bourgeoisie!  <br><br>Doors and 6, Show at 7pm.  21+ event. <br>Tickets: $20 general admission, a $25 Comrade level ticket gets you entry and a 'tha
 - **Open mics:** 7 PM One Art Community Center, 7:30 PM The Heart Ballroom Philly (Banquet Hall)
 
-## Saturday, Nov 14
+## Saturday, Nov 21
 
-- **11 AM** · [DSA Family Hike](https://www.phillydsa.org/events) — PAPERTrail Bike Cafe · _dsa_  
+- **12 PM** · [Hispanohablantes of DSA](https://www.phillydsa.org/events) — Ultimo Coffee · _dsa_  
   <h5><strong>More Info and RSVP:</strong></h5>
-    <p><a href="https://actionnetwork.org/events/dsa-family-hike">https://actionnetwork.org/events/dsa-family-hike</a></p>
+    <p><a href="https://actionnetwork.org/events/hispanohablantes-of-dsa">https://actionnetwork.org/events/hispanohablantes-of-dsa</a></p>
     
     <h5><strong>Description:</strong></h5>
-    <p>Come join us for a family hike in Whissahickon Valley Park! Enjoy nature while connecting with other parents and caregivers in Philly DSA. We'll meet at PAPERTrail Bike Cafe off Lincoln Drive, go for a brief hike, then return to the cafe for coffee and snacks. See you there!</p>
-- **12:30 PM** · [Political Education Committee Meeting](https://www.phillydsa.org/events) · _dsa_  
+    <p>Hola camaradas!! Our last casual meet up of the year will be this Saturday November 21st at Ultimo Coffee in South Philly. All levels are welcomed! Nos vemos!</p><p>In solidarity,</p><p>Pamela Wilson</p>
+- **3 PM** · [South Philly DSA Meetup](https://www.phillydsa.org/events) — Dock Street Brewery · _dsa_  
   <h5><strong>More Info and RSVP:</strong></h5>
-    <p><a href="https://actionnetwork.org/events/political-education-committee-meeting-175">https://actionnetwork.org/events/political-education-committee-meeting-175</a></p>
+    <p><a href="https://actionnetwork.org/events/south-philly-dsa-meetup-4">https://actionnetwork.org/events/south-philly-dsa-meetup-4</a></p>
     
     <h5><strong>Description:</strong></h5>
-    <p>Come join the November Political Education Committee to get involved in Political Education for the chapter!</p>
+    <h2>Our next South Philly DSA meetup! 
+</h2>
+<p>Help build your Philly community! This is a very casual, low-stakes event for DSA members and those who are DSA-curious to meet and get to know their South Philly neighbors, and see what your South Philly DSA comrades are up to. If you're brand new to the DSA, been a member for years, or just want to meet your neighbors in South Philly, then this event is for you!
+</p>
+<p>Don't forget to bring and rock your DSA swag! Hats and T-shirts will be for sale.
+</p>
+<p>They serve food so no outside food or beverage is permitted. This venue is all ages during this time.
+</p>Other DSA neighborhood meetups are being formed now. If you want to host a DSA neighborhood meetup in your neighborhood, reach out to me or 
 
-## Sunday, Nov 15
+## Sunday, Nov 22
 
-- **9 AM** · [City Camp Philly](https://www.phillydsa.org/events) — Philadelphia Ethical Society · _dsa_
-- **11 AM** · [Huge DSA Canvass Launch](https://www.phillydsa.org/events) — Columbus Square Park · _dsa_  
-  <p>Philly DSA is undertaking an unprecedented effort to elect socialist candidates that can take on the ruling class in our city. We’re up against party insiders, special interests, and millions of dollars in spending. The most effective tool we have is conversations with voters at the doors—and the sooner we start, the more power we have. </p><p>Together, we can knock on thousands of doors to launch our campaign and signal the power of our movement. No experience is necessary.</p><p><a href="https://airtable.com/appjEirWtBQVOryj0/pagmcO839uxzFYy1s/form">RSVP HERE</a></p>
+- **10:30 AM** · [Chesco Community Cleanup](https://www.phillydsa.org/events) — Reservoir Park · _dsa_  
+  <h5><strong>More Info and RSVP:</strong></h5>
+    <p><a href="https://actionnetwork.org/events/chesco-community-cleanup-4">https://actionnetwork.org/events/chesco-community-cleanup-4</a></p>
+    
+    <h5><strong>Description:</strong></h5>
+    <p>Join Chester County DSA for our next Community Clean Up Day! This time, we'll be cleaning up in Phoenixville! This is a great chance to get to know some of our comrades and make a direct impact on our community! We'll be meeting up at 10:30 a.m. at the Reservoir Park. Stick around afterwards to grab a bite together!</p>
+- **12 PM** · [Education Justice Committee November Meeting](https://www.phillydsa.org/events) — Iris' Home · _dsa_  
+  <h5><strong>More Info and RSVP:</strong></h5>
+    <p><a href="https://actionnetwork.org/events/education-justice-committee-november-meeting">https://actionnetwork.org/events/education-justice-committee-november-meeting</a></p>
+    
+    <h5><strong>Description:</strong></h5>
+    <p>Come join the Education Justice Committee as we launch our campaign to fund our schools and learn more about how our schools are funded.</p>
 - **1 PM** · Chess at Rittenhouse Square — Rittenhouse Square · _chess_
-- **2 PM** · [Philly DSA STEM Workers Meeting](https://www.phillydsa.org/events) — Haraz Coffee House · _dsa_  
-  <h5><strong>More Info and RSVP:</strong></h5>
-    <p><a href="https://actionnetwork.org/events/philly-dsa-stem-workers-meeting-2">https://actionnetwork.org/events/philly-dsa-stem-workers-meeting-2</a></p>
-    
-    <h5><strong>Description:</strong></h5>
-    <p>Do you work in Philadelphia’s STEM industry? Are you a socialist, or just someone who thinks the system isn’t working for us? Join us November 15th starting at 2 PM at the Haraz Coffee House, for an open-ended discussion on the relationship between our politics and our work. We will review the political landscape, the threats on federal grants, and the possibilities to organize. What is necessary for us to fight back and demand more, and how do we get there?</p><p>This event is organized by the Labor Committee of the Philadelphia Democratic Socialists of America, but any curious STEM workers are welcome to attend!</p>
 - **Open mics:** 6 PM The Fallser Club
 
 ## Heads up
@@ -127,7 +133,7 @@ Calendar feeds: [everything](https://maxsg.github.io/philly-events/calendar.ics)
 
 | Source | Status | Events |
 |---|---|---|
-| Philly DSA | ok | 16 |
+| Philly DSA | ok | 15 |
 | Badslava comedy open mics | ok | 27 |
 | Free Library author events | skipped (ANTHROPIC_API_KEY not set) | 0 |
 | Free Library Foundation author series | skipped (ANTHROPIC_API_KEY not set) | 0 |
@@ -138,5 +144,6 @@ Calendar feeds: [everything](https://maxsg.github.io/philly-events/calendar.ics)
 
 ## Past weeks
 
+- [2026-11-16](archive/2026-11-16.md) · [pdf](archive/2026-11-16.pdf)
 - [2026-11-09](archive/2026-11-09.md) · [pdf](archive/2026-11-09.pdf)
 - [2026-11-02](archive/2026-11-02.md) · [pdf](archive/2026-11-02.pdf)
