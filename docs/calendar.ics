@@ -8,414 +8,9 @@ X-PUBLISHED-TTL:PT12H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 SUMMARY:Open mic: Punch Line Philly
-DTSTART:20261123T214500Z
-DTEND:20261123T234500Z
-DTSTAMP:20261221T012140Z
-UID:2b643af5ae8dac74fe59@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:Punch Line Philly\, 33 E Laurel St Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:November 2026 AfroSoc General Meeting
-DTSTART:20261123T230000Z
-DTEND:20261124T003000Z
-DTSTAMP:20261221T012140Z
-UID:4311a61df5ce3d184be7@philly-events
-CATEGORIES:dsa
-DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
- "https://actionnetwork.org/events/november-2026-afrosoc-general-meeting">h
- ttps://actionnetwork.org/events/november-2026-afrosoc-general-meeting</a><
- /p>\n    \n    <h5><strong>Description:</strong></h5>\n    <p>Join the Nov
- ember General Body Meeting of the Afrosocialists and Socialists of Color (
- AFROSOC) of Philly DSA\, from 6-8PM at Workers United or over Zoom. Expect
-  discussion on the current political moment\, Political Education activity
-  on "<a href="https://drive.google.com/file/d/1UU7o4eSylBMAYhV23LWUwWc--hN
- 2KOEH/view?usp=drive_link" target="_blank">Are Prisons Absolete</a>"\, &nb
- sp\;and other standards and orientations.</p>\nSource: Philly DSA\nhttps:/
- /www.phillydsa.org/events
-LOCATION:Workers United\, 22 S 22nd St\, Philadelphia\, PA 19103
-TRANSP:TRANSPARENT
-URL:https://www.phillydsa.org/events
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: Infusion Lounge - Philly's Best Cocktails\, Hookahs & Ci
- gars
-DTSTART:20261123T230000Z
-DTEND:20261124T010000Z
-DTSTAMP:20261221T012140Z
-UID:9896fa83c28d00dbf7ee@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:Infusion Lounge - Philly's Best Cocktails\, Hookahs & Cigars\, 16
-  S 2nd St 2nd Floor Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: North Third
-DTSTART:20261124T000000Z
-DTEND:20261124T020000Z
-DTSTAMP:20261221T012140Z
-UID:3de376ccfc7f1bb44ce1@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:North Third\, 801 N 3rd St Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:“The Dispossessed” Book Club: Session #8 (Final session)
-DTSTART:20261124T000000Z
-DTEND:20261124T013000Z
-DTSTAMP:20261221T012140Z
-UID:1b33d576202e56e6a444@philly-events
-CATEGORIES:dsa
-DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
- "https://actionnetwork.org/events/the-dispossessed-book-club-session-8-fin
- al-session">https://actionnetwork.org/events/the-dispossessed-book-club-se
- ssion-8-final-session</a></p>\n    \n    <h5><strong>Description:</strong>
- </h5>\n    <p>Join Philly DSA for an exploration of the anarchist philosop
- hy through the Science Fiction Novel <em>The Dispossessed </em>By Ursula K
- . Le Guin. Join to discuss\, understand\, and critique anarchist philosoph
- y by examining an imagined example of what such a society could look like 
- through virtual discussion.</p><p>This is a <strong>theory light</strong><
- strong><em> </em></strong><strong>reading group</strong>\, anarchist theor
- y will be examined as optional supplements\, but any reading beyond the no
- vel will be done together during the session.</p><p>This session will cove
- r Chapters 13-14 and discussion of <a href="https://theanarchistlibrary.or
- g/library/seeds-for-change-consensus-decision-making"><em>\nSource: Philly
-  DSA\nhttps://www.phillydsa.org/events
-TRANSP:TRANSPARENT
-URL:https://www.phillydsa.org/events
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: 254
-DTSTART:20261124T013000Z
-DTEND:20261124T033000Z
-DTSTAMP:20261221T012140Z
-UID:a262f9592c321574f803@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:254\, 254 S 12th St Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: Saint Lazarus Bar
-DTSTART:20261124T020000Z
-DTEND:20261124T040000Z
-DTSTAMP:20261221T012140Z
-UID:0980f18cbc8d8ac5c860@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:Saint Lazarus Bar\, 102 W. Girard Ave Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Chesco workshop
-DTSTART:20261124T223000Z
-DTEND:20261125T010000Z
-DTSTAMP:20261221T012140Z
-UID:e69705659bfd09c14ff6@philly-events
-CATEGORIES:dsa
-DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
- "https://actionnetwork.org/events/chesco-workshop-5">https://actionnetwork
- .org/events/chesco-workshop-5</a></p>\n    \n    <h5><strong>Description:<
- /strong></h5>\n    <p>Join us for our recurring monthly workshop at 5:30 p
- .m. at the Hung Vuong Food Market in Berwyn! We'll be grabbing dinner and 
- working collaboratively on various projects within the branch. All members
-  are welcome to hang out\, regardless of their current project involvement
- s! We will wrap things up around 8:00 p.m. This is a great opportunity to 
- get involved. We hope to see you there\, comrades! 🌹</p>\nSource: Phill
- y DSA\nhttps://www.phillydsa.org/events
-LOCATION:Hung Vuong Food Market\, Swedesford Road\, Berwyn\, PA 19312
-TRANSP:TRANSPARENT
-URL:https://www.phillydsa.org/events
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: Ortlieb's
-DTSTART:20261125T000000Z
-DTEND:20261125T020000Z
-DTSTAMP:20261221T012140Z
-UID:de00bb7ec97a26b1c96c@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:Ortlieb's\, 847 N 3rd St Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: Helium Comedy Club
-DTSTART:20261125T003000Z
-DTEND:20261125T023000Z
-DTSTAMP:20261221T012140Z
-UID:5c87be498c94dbbf65e6@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:Helium Comedy Club\, 2031 Sansom St Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: Sweeney’s Station Saloon
-DTSTART:20261125T010000Z
-DTEND:20261125T030000Z
-DTSTAMP:20261221T012140Z
-UID:dd8980ed78ed0d6810a9@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:Sweeney’s Station Saloon\, 13639 Philmont Ave Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: Time
-DTSTART:20261125T020000Z
-DTEND:20261125T040000Z
-DTSTAMP:20261221T012140Z
-UID:56c4d3146d6913655756@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:Time\, 1315 Sansom St Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: 2 Street Pub
-DTSTART:20261125T033000Z
-DTEND:20261125T053000Z
-DTSTAMP:20261221T012140Z
-UID:7493f350d2df156d13d3@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:2 Street Pub\, 1400 S 2nd St Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: Love Now Media HQ
-DTSTART:20261125T210000Z
-DTEND:20261125T230000Z
-DTSTAMP:20261221T012140Z
-UID:50c9a40de4df60def6ce@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:Love Now Media HQ\, 932 Market St Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Chess at Rittenhouse Square
-DTSTART:20261125T230000Z
-DTEND:20261126T020000Z
-DTSTAMP:20261221T012140Z
-UID:03549ba32d1b7ae75155@philly-events
-CATEGORIES:chess
-DESCRIPTION:Source: Your list
-LOCATION:Rittenhouse Square\, Rittenhouse Square\, Philadelphia\, PA
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: Cookie's Place
-DTSTART:20261126T000000Z
-DTEND:20261126T020000Z
-DTSTAMP:20261221T012140Z
-UID:2affe3c214d0c5e3837f@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:Cookie's Place\, 1316 S 36th St Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: Club 624
-DTSTART:20261126T003000Z
-DTEND:20261126T023000Z
-DTSTAMP:20261221T012140Z
-UID:1339c1de4d3de8ec1363@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:Club 624\, 624 S 6th St Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: Paddy Whacks
-DTSTART:20261126T010000Z
-DTEND:20261126T030000Z
-DTSTAMP:20261221T012140Z
-UID:66905a91938ce06595ef@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:Paddy Whacks\, 150 South St Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: SouthHouse
-DTSTART:20261126T010000Z
-DTEND:20261126T030000Z
-DTSTAMP:20261221T012140Z
-UID:520acd2ae93b8b3023c7@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:SouthHouse\, 2535 S 13th St Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: Stir Lounge
-DTSTART:20261126T010000Z
-DTEND:20261126T030000Z
-DTSTAMP:20261221T012140Z
-UID:5a5a7f0746bb1fadb067@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:Stir Lounge\, 1705 Chancellor St Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: Watutsi Pub
-DTSTART:20261126T020000Z
-DTEND:20261126T040000Z
-DTSTAMP:20261221T012140Z
-UID:8c084631b7131971e82c@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:Watutsi Pub\, 4600 Walnut St Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: Gojjo
-DTSTART:20261127T000000Z
-DTEND:20261127T020000Z
-DTSTAMP:20261221T012140Z
-UID:c4a88d2dc16a34f8cb35@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:Gojjo\, 4540 Baltimore Ave Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: The Monkey Club
-DTSTART:20261127T000000Z
-DTEND:20261127T020000Z
-DTSTAMP:20261221T012140Z
-UID:a639a18cb4f0fb4126f4@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:The Monkey Club\, 2101 E York St Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: McGillin's Olde Ale House
-DTSTART:20261127T020000Z
-DTEND:20261127T040000Z
-DTSTAMP:20261221T012140Z
-UID:e431ae3269ceb870a30c@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:McGillin's Olde Ale House\, 1310 Drury St Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: Moonshine Philly
-DTSTART:20261127T030000Z
-DTEND:20261127T050000Z
-DTSTAMP:20261221T012140Z
-UID:ecfc271afecd09c16d5a@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:Moonshine Philly\, 1825 E Moyamensing Ave Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: One Art Community Center
-DTSTART:20261128T000000Z
-DTEND:20261128T020000Z
-DTSTAMP:20261221T012140Z
-UID:7064d4eeb93adad8a122@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:One Art Community Center\, 1431-39 N 52nd St Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: The Heart Ballroom Philly (Banquet Hall)
-DTSTART:20261128T003000Z
-DTEND:20261128T023000Z
-DTSTAMP:20261221T012140Z
-UID:87495f8cb4acee1e44ab@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:The Heart Ballroom Philly (Banquet Hall)\, 2038 E Willard St 1st 
- Fl Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Chess at Rittenhouse Square
-DTSTART:20261129T180000Z
-DTEND:20261129T220000Z
-DTSTAMP:20261221T012140Z
-UID:c2f748d5706e8eda967c@philly-events
-CATEGORIES:chess
-DESCRIPTION:Source: Your list
-LOCATION:Rittenhouse Square\, Rittenhouse Square\, Philadelphia\, PA
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: The Fallser Club
-DTSTART:20261129T230000Z
-DTEND:20261130T010000Z
-DTSTAMP:20261221T012140Z
-UID:3f42f8ccb2e9e0b41656@philly-events
-CATEGORIES:open-mic
-DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
- elphia-open-mics.php
-LOCATION:The Fallser Club\, 3721 Midvale Ave Philadelphia PA
-TRANSP:TRANSPARENT
-URL:https://badslava.com/philadelphia-open-mics.php
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Open mic: Punch Line Philly
 DTSTART:20261130T214500Z
 DTEND:20261130T234500Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:5475c23dc19d1ae9132b@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -428,7 +23,7 @@ BEGIN:VEVENT
 SUMMARY:Cinema with Comrades Happy Hour + Movie Meetup
 DTSTART:20261130T230000Z
 DTEND:20261201T023000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:dd03449adbe259979db0@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -456,7 +51,7 @@ SUMMARY:Open mic: Infusion Lounge - Philly's Best Cocktails\, Hookahs & Ci
  gars
 DTSTART:20261130T230000Z
 DTEND:20261201T010000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:4c200e269a818c9f7422@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -470,7 +65,7 @@ BEGIN:VEVENT
 SUMMARY:"The Dispossessed" Book Club: Session #9
 DTSTART:20261201T000000Z
 DTEND:20261201T013000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:7b44e2eaccff27aafe9c@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -495,7 +90,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: North Third
 DTSTART:20261201T000000Z
 DTEND:20261201T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:0ce9ff184918727ca428@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -508,7 +103,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: 254
 DTSTART:20261201T013000Z
 DTEND:20261201T033000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:ca85d48536604681a426@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -521,7 +116,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Saint Lazarus Bar
 DTSTART:20261201T020000Z
 DTEND:20261201T040000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:d28b95bc92ea445e59c0@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -534,7 +129,7 @@ BEGIN:VEVENT
 SUMMARY:Member Engagement Committee Meeting
 DTSTART:20261202T000000Z
 DTEND:20261202T013000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:0f5547275aba0668e2de@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -557,7 +152,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Ortlieb's
 DTSTART:20261202T000000Z
 DTEND:20261202T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:6cae292d0480ea63885c@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -570,7 +165,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Helium Comedy Club
 DTSTART:20261202T003000Z
 DTEND:20261202T023000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:179c66f957e170d6064e@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -583,7 +178,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Sweeney’s Station Saloon
 DTSTART:20261202T010000Z
 DTEND:20261202T030000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:42e5847d675e8b207409@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -596,7 +191,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Time
 DTSTART:20261202T020000Z
 DTEND:20261202T040000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:a699a1049ea67ff572b1@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -609,7 +204,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: 2 Street Pub
 DTSTART:20261202T033000Z
 DTEND:20261202T053000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:ab1fa7fab3223bb65e0e@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -622,7 +217,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Love Now Media HQ
 DTSTART:20261202T210000Z
 DTEND:20261202T230000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:f547ed3f40ebc2a7a130@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -635,7 +230,7 @@ BEGIN:VEVENT
 SUMMARY:Chess at Rittenhouse Square
 DTSTART:20261202T230000Z
 DTEND:20261203T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:fa80ff101ae1ca80ff8c@philly-events
 CATEGORIES:chess
 DESCRIPTION:Source: Your list
@@ -646,7 +241,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Cookie's Place
 DTSTART:20261203T000000Z
 DTEND:20261203T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:a526e8d90ab75b4a6b3c@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -659,7 +254,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Club 624
 DTSTART:20261203T003000Z
 DTEND:20261203T023000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:a4dc6c1c91777f9d8f04@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -672,7 +267,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Paddy Whacks
 DTSTART:20261203T010000Z
 DTEND:20261203T030000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:2555655b6e90bd78c7db@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -685,7 +280,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: SouthHouse
 DTSTART:20261203T010000Z
 DTEND:20261203T030000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:53c0fd2f6baea462f32e@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -698,7 +293,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Stir Lounge
 DTSTART:20261203T010000Z
 DTEND:20261203T030000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:eda1ee3e18089ccfb6f5@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -711,7 +306,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Watutsi Pub
 DTSTART:20261203T020000Z
 DTEND:20261203T040000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:cf1d3e06b0aa7f535c41@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -724,7 +319,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Gojjo
 DTSTART:20261204T000000Z
 DTEND:20261204T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:2604968e8f9c08df5a0c@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -737,7 +332,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: The Monkey Club
 DTSTART:20261204T000000Z
 DTEND:20261204T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:28b89ac6e6b73a3f6b72@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -750,7 +345,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: McGillin's Olde Ale House
 DTSTART:20261204T020000Z
 DTEND:20261204T040000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:1673cb32823beb925d97@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -763,7 +358,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Moonshine Philly
 DTSTART:20261204T030000Z
 DTEND:20261204T050000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:7830abc5b4c66cb6e371@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -776,7 +371,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: One Art Community Center
 DTSTART:20261205T000000Z
 DTEND:20261205T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:eeda31708073b91fc1d1@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -789,7 +384,7 @@ BEGIN:VEVENT
 SUMMARY:Philly DSA Fundraiser for 2027 City Council
 DTSTART:20261205T000000Z
 DTEND:20261205T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:5ad92b977a1714b043eb@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -816,7 +411,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: The Heart Ballroom Philly (Banquet Hall)
 DTSTART:20261205T003000Z
 DTEND:20261205T023000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:314b189bf0d327bbbc8e@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -830,7 +425,7 @@ BEGIN:VEVENT
 SUMMARY:Chesco DSA Convention
 DTSTART:20261205T170000Z
 DTEND:20261205T210000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:cbff21f27d31bc424daf@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -852,7 +447,7 @@ BEGIN:VEVENT
 SUMMARY:Chess at Rittenhouse Square
 DTSTART:20261206T180000Z
 DTEND:20261206T220000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:e3ff9acf1b9b01d56810@philly-events
 CATEGORIES:chess
 DESCRIPTION:Source: Your list
@@ -863,7 +458,7 @@ BEGIN:VEVENT
 SUMMARY:Win City Funding for Philly Schools Sunday Canvass
 DTSTART:20261206T180000Z
 DTEND:20261206T200000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:8cba18d3311f330fdca4@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -881,7 +476,7 @@ BEGIN:VEVENT
 SUMMARY:SocFem Caucus Meeting
 DTSTART:20261206T190000Z
 DTEND:20261206T210000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:4dad18096c31dd4656a6@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -902,7 +497,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: The Fallser Club
 DTSTART:20261206T230000Z
 DTEND:20261207T010000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:c297476e14310981d8b2@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -915,7 +510,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Punch Line Philly
 DTSTART:20261207T214500Z
 DTEND:20261207T234500Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:ac74b2e18b8d2fe87874@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -928,7 +523,7 @@ BEGIN:VEVENT
 SUMMARY:Housing Committee Monthly Meeting
 DTSTART:20261207T230000Z
 DTEND:20261208T010000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:f1db7d33ac13ce74271c@philly-events
 CATEGORIES:dsa
 DESCRIPTION:RSVP here: <a href="https://bit.ly/rsvp-housing-dsa">https://
@@ -943,7 +538,7 @@ SUMMARY:Open mic: Infusion Lounge - Philly's Best Cocktails\, Hookahs & Ci
  gars
 DTSTART:20261207T230000Z
 DTEND:20261208T010000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:0b220f44b826630225db@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -957,7 +552,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: North Third
 DTSTART:20261208T000000Z
 DTEND:20261208T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:bc8cf77e9887523b020a@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -970,7 +565,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: 254
 DTSTART:20261208T013000Z
 DTEND:20261208T033000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:f0a1704cbbe0814f2d2e@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -983,7 +578,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Saint Lazarus Bar
 DTSTART:20261208T020000Z
 DTEND:20261208T040000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:84f6f8aed5c54ca3e873@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -996,7 +591,7 @@ BEGIN:VEVENT
 SUMMARY:Night School: What is Dialectical Materialism
 DTSTART:20261208T233000Z
 DTEND:20261209T010000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:989f2cb0afc64e5ea020@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -1023,7 +618,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Ortlieb's
 DTSTART:20261209T000000Z
 DTEND:20261209T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:3eb8a5f2ff24c906d1e5@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1036,7 +631,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Helium Comedy Club
 DTSTART:20261209T003000Z
 DTEND:20261209T023000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:f0e9e98a04311f48361c@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1049,7 +644,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Sweeney’s Station Saloon
 DTSTART:20261209T010000Z
 DTEND:20261209T030000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:4c737dc187cb929e4032@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1062,7 +657,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Time
 DTSTART:20261209T020000Z
 DTEND:20261209T040000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:7f26cc0d3a1a8cf6c08d@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1075,7 +670,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: 2 Street Pub
 DTSTART:20261209T033000Z
 DTEND:20261209T053000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:90543692b361918d5071@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1088,7 +683,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Love Now Media HQ
 DTSTART:20261209T210000Z
 DTEND:20261209T230000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:d4219974557350f2d32f@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1101,7 +696,7 @@ BEGIN:VEVENT
 SUMMARY:Chess at Rittenhouse Square
 DTSTART:20261209T230000Z
 DTEND:20261210T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:10cd97c8e7132a0be420@philly-events
 CATEGORIES:chess
 DESCRIPTION:Source: Your list
@@ -1112,7 +707,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Cookie's Place
 DTSTART:20261210T000000Z
 DTEND:20261210T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:3c06073841767646b00c@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1125,7 +720,7 @@ BEGIN:VEVENT
 SUMMARY:Philly DSA New Member 101
 DTSTART:20261210T000000Z
 DTEND:20261210T013000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:3e263b0b506a2ef3b92e@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -1147,7 +742,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Club 624
 DTSTART:20261210T003000Z
 DTEND:20261210T023000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:43ee9142b86d2fe1828e@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1160,7 +755,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Paddy Whacks
 DTSTART:20261210T010000Z
 DTEND:20261210T030000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:5dd770e7530112f31bd5@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1173,7 +768,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: SouthHouse
 DTSTART:20261210T010000Z
 DTEND:20261210T030000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:a27b4cb908c20ae325bc@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1186,7 +781,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Stir Lounge
 DTSTART:20261210T010000Z
 DTEND:20261210T030000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:1b5f3e36e13317ad0251@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1199,7 +794,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Watutsi Pub
 DTSTART:20261210T020000Z
 DTEND:20261210T040000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:bdd158bb828d764b5b72@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1212,7 +807,7 @@ BEGIN:VEVENT
 SUMMARY:Win City Funding for Philly Schools Thursday Canvass
 DTSTART:20261210T220000Z
 DTEND:20261211T000000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:e32b39fdf589755073d5@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -1230,7 +825,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Gojjo
 DTSTART:20261211T000000Z
 DTEND:20261211T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:96d78d42737922b96917@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1243,7 +838,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: The Monkey Club
 DTSTART:20261211T000000Z
 DTEND:20261211T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:d78ca42a47b47fa871e2@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1256,7 +851,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: McGillin's Olde Ale House
 DTSTART:20261211T020000Z
 DTEND:20261211T040000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:464936396132fee2e4a4@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1269,7 +864,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Moonshine Philly
 DTSTART:20261211T030000Z
 DTEND:20261211T050000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:62260f954f4a63e2d1a0@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1282,7 +877,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: One Art Community Center
 DTSTART:20261212T000000Z
 DTEND:20261212T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:0f93e81ebd6114ed2e13@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1295,7 +890,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: The Heart Ballroom Philly (Banquet Hall)
 DTSTART:20261212T003000Z
 DTEND:20261212T023000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:ad4f01fa1cd7f6f33ec7@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1309,7 +904,7 @@ BEGIN:VEVENT
 SUMMARY:December General Meeting
 DTSTART:20261212T170000Z
 DTEND:20261212T210000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:5f3d65be1e57b621445f@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<span><span><a href="https://airtable.com/app5bcZnU7YYXhPqd/pa
@@ -1330,7 +925,7 @@ BEGIN:VEVENT
 SUMMARY:Chess at Rittenhouse Square
 DTSTART:20261213T180000Z
 DTEND:20261213T220000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:e182a0b9c0f1e928e239@philly-events
 CATEGORIES:chess
 DESCRIPTION:Source: Your list
@@ -1341,7 +936,7 @@ BEGIN:VEVENT
 SUMMARY:December Labor Committee Open Meeting
 DTSTART:20261213T190000Z
 DTEND:20261213T210000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:69ddcdeb8798b75c6727@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -1360,7 +955,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: The Fallser Club
 DTSTART:20261213T230000Z
 DTEND:20261214T010000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:aadf8f81c38769843878@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1373,7 +968,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Punch Line Philly
 DTSTART:20261214T214500Z
 DTEND:20261214T234500Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:f51d301e82f2729fca5f@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1386,7 +981,7 @@ BEGIN:VEVENT
 SUMMARY:Lingua Franca: Solidarity Cinema with Isabel Sandoval
 DTSTART:20261214T230000Z
 DTEND:20261215T013000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:302c62e93e4aaacc5475@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -1414,7 +1009,7 @@ SUMMARY:Open mic: Infusion Lounge - Philly's Best Cocktails\, Hookahs & Ci
  gars
 DTSTART:20261214T230000Z
 DTEND:20261215T010000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:19126f172ba7aa18c88c@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1428,7 +1023,7 @@ BEGIN:VEVENT
 SUMMARY:Program Commission Monthly Meeting
 DTSTART:20261214T230000Z
 DTEND:20261215T010000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:fe74f627c3d68586e306@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -1444,7 +1039,7 @@ BEGIN:VEVENT
 SUMMARY:Ecosocialism Dec 2026 Meeting
 DTSTART:20261214T233000Z
 DTEND:20261215T010000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:732b3e3b916e8f37d2d5@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -1463,7 +1058,7 @@ BEGIN:VEVENT
 SUMMARY:Socialism 101
 DTSTART:20261214T233000Z
 DTEND:20261215T010000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:d98992724e876122eabd@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -1481,7 +1076,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: North Third
 DTSTART:20261215T000000Z
 DTEND:20261215T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:086f86f59b2ab05c1a53@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1494,7 +1089,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: 254
 DTSTART:20261215T013000Z
 DTEND:20261215T033000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:50fa578fb41b9f50aeb1@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1507,7 +1102,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Saint Lazarus Bar
 DTSTART:20261215T020000Z
 DTEND:20261215T040000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:77103e51357db81f477b@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1520,7 +1115,7 @@ BEGIN:VEVENT
 SUMMARY:Philly DSA New Member Social
 DTSTART:20261215T230000Z
 DTEND:20261216T013000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:01ecccc9756c86df6801@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -1540,7 +1135,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Ortlieb's
 DTSTART:20261216T000000Z
 DTEND:20261216T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:2f23a6f4f2c9cdc0fa81@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1553,7 +1148,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Helium Comedy Club
 DTSTART:20261216T003000Z
 DTEND:20261216T023000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:d4de134eb432bcdbe97c@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1566,7 +1161,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Sweeney’s Station Saloon
 DTSTART:20261216T010000Z
 DTEND:20261216T030000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:d036fd5ca01d9d501121@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1579,7 +1174,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Time
 DTSTART:20261216T020000Z
 DTEND:20261216T040000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:a741722b3b7bff108cd2@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1592,7 +1187,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: 2 Street Pub
 DTSTART:20261216T033000Z
 DTEND:20261216T053000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:69eb1fd9bded2b0c07b0@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1605,7 +1200,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Love Now Media HQ
 DTSTART:20261216T210000Z
 DTEND:20261216T230000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:02c688752d6ac9609c2d@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1618,7 +1213,7 @@ BEGIN:VEVENT
 SUMMARY:Chess at Rittenhouse Square
 DTSTART:20261216T230000Z
 DTEND:20261217T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:8ef472d8cfdff2248f7c@philly-events
 CATEGORIES:chess
 DESCRIPTION:Source: Your list
@@ -1629,7 +1224,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Cookie's Place
 DTSTART:20261217T000000Z
 DTEND:20261217T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:620105896a95d5ecfa23@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1642,7 +1237,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Club 624
 DTSTART:20261217T003000Z
 DTEND:20261217T023000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:cf272d5afaa622fb13fe@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1655,7 +1250,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Paddy Whacks
 DTSTART:20261217T010000Z
 DTEND:20261217T030000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:b7e997a4196deed4027a@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1668,7 +1263,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: SouthHouse
 DTSTART:20261217T010000Z
 DTEND:20261217T030000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:52a9dd9c982aacdee58f@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1681,7 +1276,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Stir Lounge
 DTSTART:20261217T010000Z
 DTEND:20261217T030000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:165d5afed21f06c4c750@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1694,7 +1289,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Watutsi Pub
 DTSTART:20261217T020000Z
 DTEND:20261217T040000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:afda5f839e167c024c49@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1707,7 +1302,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Gojjo
 DTSTART:20261218T000000Z
 DTEND:20261218T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:689ddd405775286a5f6d@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1720,7 +1315,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: The Monkey Club
 DTSTART:20261218T000000Z
 DTEND:20261218T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:a82a872646c3e6a5e2ba@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1733,7 +1328,7 @@ BEGIN:VEVENT
 SUMMARY:Trans Rights and Bodily Autonomy Meeting
 DTSTART:20261218T000000Z
 DTEND:20261218T010000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:590b2554e443ea8cf47b@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -1750,7 +1345,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: McGillin's Olde Ale House
 DTSTART:20261218T020000Z
 DTEND:20261218T040000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:83948c79f848e67c87a3@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1763,7 +1358,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Moonshine Philly
 DTSTART:20261218T030000Z
 DTEND:20261218T050000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:4e639152ce668364088d@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1776,7 +1371,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: One Art Community Center
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:e6fd70521bb83f163faa@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1789,7 +1384,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: The Heart Ballroom Philly (Banquet Hall)
 DTSTART:20261219T003000Z
 DTEND:20261219T023000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:f2bd5b6f480315b02991@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1803,7 +1398,7 @@ BEGIN:VEVENT
 SUMMARY:Holiday Party & Chapter Fundraiser
 DTSTART:20261219T210000Z
 DTEND:20261220T000000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:b9037548034db9cfa429@philly-events
 CATEGORIES:dsa
 DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
@@ -1827,7 +1422,7 @@ BEGIN:VEVENT
 SUMMARY:Chess at Rittenhouse Square
 DTSTART:20261220T180000Z
 DTEND:20261220T220000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:768b30aa11343731cbd6@philly-events
 CATEGORIES:chess
 DESCRIPTION:Source: Your list
@@ -1838,7 +1433,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: The Fallser Club
 DTSTART:20261220T230000Z
 DTEND:20261221T010000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:8516ddfbf6e197df3a73@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1851,7 +1446,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Punch Line Philly
 DTSTART:20261221T214500Z
 DTEND:20261221T234500Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:069beb219e0016ec90b2@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1865,7 +1460,7 @@ SUMMARY:Open mic: Infusion Lounge - Philly's Best Cocktails\, Hookahs & Ci
  gars
 DTSTART:20261221T230000Z
 DTEND:20261222T010000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:2dbd07b57f8737a2224b@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1879,7 +1474,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: North Third
 DTSTART:20261222T000000Z
 DTEND:20261222T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:e4d1c6d928ceffff0cf5@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1892,7 +1487,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: 254
 DTSTART:20261222T013000Z
 DTEND:20261222T033000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:be4f8e6a1bf58a4ac18d@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1905,7 +1500,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Saint Lazarus Bar
 DTSTART:20261222T020000Z
 DTEND:20261222T040000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:1a19a0f738e6e26af9dd@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1918,7 +1513,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Ortlieb's
 DTSTART:20261223T000000Z
 DTEND:20261223T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:611ec5e19d5651313dd8@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1931,7 +1526,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Helium Comedy Club
 DTSTART:20261223T003000Z
 DTEND:20261223T023000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:a656c537eb5080d9b6c4@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1944,7 +1539,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Sweeney’s Station Saloon
 DTSTART:20261223T010000Z
 DTEND:20261223T030000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:31f465bbc18fe2da2477@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1957,7 +1552,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Time
 DTSTART:20261223T020000Z
 DTEND:20261223T040000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:82f77f12ef0e0766d413@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1970,7 +1565,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: 2 Street Pub
 DTSTART:20261223T033000Z
 DTEND:20261223T053000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:abb6b70bd99577783ebd@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1983,7 +1578,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Love Now Media HQ
 DTSTART:20261223T210000Z
 DTEND:20261223T230000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:becdc80f9b6c00bc817e@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -1996,7 +1591,7 @@ BEGIN:VEVENT
 SUMMARY:Chess at Rittenhouse Square
 DTSTART:20261223T230000Z
 DTEND:20261224T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:cf5da5ee12e334c2843e@philly-events
 CATEGORIES:chess
 DESCRIPTION:Source: Your list
@@ -2007,7 +1602,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Cookie's Place
 DTSTART:20261224T000000Z
 DTEND:20261224T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:324665b8ffddd561b050@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -2020,7 +1615,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Club 624
 DTSTART:20261224T003000Z
 DTEND:20261224T023000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:cee5356dd98a8a15a793@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -2033,7 +1628,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Paddy Whacks
 DTSTART:20261224T010000Z
 DTEND:20261224T030000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:a187d027c94975354a14@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -2046,7 +1641,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: SouthHouse
 DTSTART:20261224T010000Z
 DTEND:20261224T030000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:a66771cef6900c35805f@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -2059,7 +1654,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Stir Lounge
 DTSTART:20261224T010000Z
 DTEND:20261224T030000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:370afab72784e51ffddc@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -2072,7 +1667,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Watutsi Pub
 DTSTART:20261224T020000Z
 DTEND:20261224T040000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:8259bc14f88bd51dc15e@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -2085,7 +1680,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Gojjo
 DTSTART:20261225T000000Z
 DTEND:20261225T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:f840ec0958bb8a800544@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -2098,7 +1693,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: The Monkey Club
 DTSTART:20261225T000000Z
 DTEND:20261225T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:af9f93ddc2e778e4d8d3@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -2111,7 +1706,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: McGillin's Olde Ale House
 DTSTART:20261225T020000Z
 DTEND:20261225T040000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:2b8a77c4d1de17bd6292@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -2124,7 +1719,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: Moonshine Philly
 DTSTART:20261225T030000Z
 DTEND:20261225T050000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:4767ed43fee3de766c9b@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -2137,7 +1732,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: One Art Community Center
 DTSTART:20261226T000000Z
 DTEND:20261226T020000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:5c8508aaed249820c8df@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -2150,7 +1745,7 @@ BEGIN:VEVENT
 SUMMARY:Open mic: The Heart Ballroom Philly (Banquet Hall)
 DTSTART:20261226T003000Z
 DTEND:20261226T023000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:6f61b78744f43ab336a0@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
@@ -2164,7 +1759,7 @@ BEGIN:VEVENT
 SUMMARY:Chess at Rittenhouse Square
 DTSTART:20261227T180000Z
 DTEND:20261227T220000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:2dedcbe312aeda55189e@philly-events
 CATEGORIES:chess
 DESCRIPTION:Source: Your list
@@ -2175,8 +1770,365 @@ BEGIN:VEVENT
 SUMMARY:Open mic: The Fallser Club
 DTSTART:20261227T230000Z
 DTEND:20261228T010000Z
-DTSTAMP:20261221T012140Z
+DTSTAMP:20261228T021349Z
 UID:5416860492f2a51799c5@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:The Fallser Club\, 3721 Midvale Ave Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: Punch Line Philly
+DTSTART:20261228T214500Z
+DTEND:20261228T234500Z
+DTSTAMP:20261228T021349Z
+UID:c36557b9d830faf8d024@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:Punch Line Philly\, 33 E Laurel St Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: Infusion Lounge - Philly's Best Cocktails\, Hookahs & Ci
+ gars
+DTSTART:20261228T230000Z
+DTEND:20261229T010000Z
+DTSTAMP:20261228T021349Z
+UID:5712f3f67d05f6cb454c@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:Infusion Lounge - Philly's Best Cocktails\, Hookahs & Cigars\, 16
+  S 2nd St 2nd Floor Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: North Third
+DTSTART:20261229T000000Z
+DTEND:20261229T020000Z
+DTSTAMP:20261228T021349Z
+UID:c7e5ea069be67db1d030@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:North Third\, 801 N 3rd St Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: 254
+DTSTART:20261229T013000Z
+DTEND:20261229T033000Z
+DTSTAMP:20261228T021349Z
+UID:89557edd5ec63ab6776f@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:254\, 254 S 12th St Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: Saint Lazarus Bar
+DTSTART:20261229T020000Z
+DTEND:20261229T040000Z
+DTSTAMP:20261228T021349Z
+UID:18dddd312479e6962127@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:Saint Lazarus Bar\, 102 W. Girard Ave Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: Ortlieb's
+DTSTART:20261230T000000Z
+DTEND:20261230T020000Z
+DTSTAMP:20261228T021349Z
+UID:637e8ad7a750936aed9e@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:Ortlieb's\, 847 N 3rd St Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Program School: Workers Deserve More
+DTSTART:20261230T000000Z
+DTEND:20261230T013000Z
+DTSTAMP:20261228T021349Z
+UID:1ac3f8d20c0ad7cc981d@philly-events
+CATEGORIES:dsa
+DESCRIPTION:<h5><strong>More Info and RSVP:</strong></h5>\n    <p><a href=
+ "https://actionnetwork.org/events/program-school-workers-deserve-more">htt
+ ps://actionnetwork.org/events/program-school-workers-deserve-more</a></p>
+ \n    \n    <h5><strong>Description:</strong></h5>\n    <p>Join us for thi
+ s special session of the Program School where we will be discuss DSA very 
+ own national program: <a href="https://program.dsausa.org/?gad_source=1&ga
+ d_campaignid=24416816581&gbraid=0AAAABE4cILn_SeQC56JlM-fMV9HGiP8Zk&gclid=C
+ j0KCQiAzeXXBhCGARIsADO5-zEcE3N2snwhG5NIpxvAv61HFBKI4jFMc0uI0KeTZUYOFfQoOqC
+ bzZAaAiEOEALw_wcB">Workers Deserve More</a>! RSVP to get the zoom link bef
+ ore the meeting!</p>\nSource: Philly DSA\nhttps://www.phillydsa.org/events
+TRANSP:TRANSPARENT
+URL:https://www.phillydsa.org/events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: Helium Comedy Club
+DTSTART:20261230T003000Z
+DTEND:20261230T023000Z
+DTSTAMP:20261228T021349Z
+UID:84a231eb3ead3f27f0f5@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:Helium Comedy Club\, 2031 Sansom St Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: Sweeney’s Station Saloon
+DTSTART:20261230T010000Z
+DTEND:20261230T030000Z
+DTSTAMP:20261228T021349Z
+UID:9402a9331e383e989ed0@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:Sweeney’s Station Saloon\, 13639 Philmont Ave Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: Time
+DTSTART:20261230T020000Z
+DTEND:20261230T040000Z
+DTSTAMP:20261228T021349Z
+UID:14142d83a11ea26e194f@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:Time\, 1315 Sansom St Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: 2 Street Pub
+DTSTART:20261230T033000Z
+DTEND:20261230T053000Z
+DTSTAMP:20261228T021349Z
+UID:07b558b20c7e9a0d6c50@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:2 Street Pub\, 1400 S 2nd St Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: Love Now Media HQ
+DTSTART:20261230T210000Z
+DTEND:20261230T230000Z
+DTSTAMP:20261228T021349Z
+UID:5d78c33cf447f1e8d1bc@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:Love Now Media HQ\, 932 Market St Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chess at Rittenhouse Square
+DTSTART:20261230T230000Z
+DTEND:20261231T020000Z
+DTSTAMP:20261228T021349Z
+UID:2fd406c10e45dab99828@philly-events
+CATEGORIES:chess
+DESCRIPTION:Source: Your list
+LOCATION:Rittenhouse Square\, Rittenhouse Square\, Philadelphia\, PA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: Cookie's Place
+DTSTART:20261231T000000Z
+DTEND:20261231T020000Z
+DTSTAMP:20261228T021349Z
+UID:529a2a92de183022bd73@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:Cookie's Place\, 1316 S 36th St Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: Club 624
+DTSTART:20261231T003000Z
+DTEND:20261231T023000Z
+DTSTAMP:20261228T021349Z
+UID:e6566ee9443ade8d8caf@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:Club 624\, 624 S 6th St Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: Paddy Whacks
+DTSTART:20261231T010000Z
+DTEND:20261231T030000Z
+DTSTAMP:20261228T021349Z
+UID:107b76a6670822039ef1@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:Paddy Whacks\, 150 South St Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: SouthHouse
+DTSTART:20261231T010000Z
+DTEND:20261231T030000Z
+DTSTAMP:20261228T021349Z
+UID:ca1d7abe3f78fc1f9e6c@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:SouthHouse\, 2535 S 13th St Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: Stir Lounge
+DTSTART:20261231T010000Z
+DTEND:20261231T030000Z
+DTSTAMP:20261228T021349Z
+UID:5719c542c12bc5c9cc3f@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:Stir Lounge\, 1705 Chancellor St Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: Watutsi Pub
+DTSTART:20261231T020000Z
+DTEND:20261231T040000Z
+DTSTAMP:20261228T021349Z
+UID:2bf4b3f0f0c8146fd58e@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:Watutsi Pub\, 4600 Walnut St Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: Gojjo
+DTSTART:20270101T000000Z
+DTEND:20270101T020000Z
+DTSTAMP:20261228T021349Z
+UID:fb3e4d296757a999a37b@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:Gojjo\, 4540 Baltimore Ave Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: The Monkey Club
+DTSTART:20270101T000000Z
+DTEND:20270101T020000Z
+DTSTAMP:20261228T021349Z
+UID:c2511d14e1fb4b7c036d@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:The Monkey Club\, 2101 E York St Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: McGillin's Olde Ale House
+DTSTART:20270101T020000Z
+DTEND:20270101T040000Z
+DTSTAMP:20261228T021349Z
+UID:04f3991026b48772d14e@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:McGillin's Olde Ale House\, 1310 Drury St Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: Moonshine Philly
+DTSTART:20270101T030000Z
+DTEND:20270101T050000Z
+DTSTAMP:20261228T021349Z
+UID:828bd1e12d1c820defff@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:Moonshine Philly\, 1825 E Moyamensing Ave Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: One Art Community Center
+DTSTART:20270102T000000Z
+DTEND:20270102T020000Z
+DTSTAMP:20261228T021349Z
+UID:68b030d533a8b33aedb6@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:One Art Community Center\, 1431-39 N 52nd St Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: The Heart Ballroom Philly (Banquet Hall)
+DTSTART:20270102T003000Z
+DTEND:20270102T023000Z
+DTSTAMP:20261228T021349Z
+UID:0a0d50061a4ff4aa0980@philly-events
+CATEGORIES:open-mic
+DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
+ elphia-open-mics.php
+LOCATION:The Heart Ballroom Philly (Banquet Hall)\, 2038 E Willard St 1st 
+ Fl Philadelphia PA
+TRANSP:TRANSPARENT
+URL:https://badslava.com/philadelphia-open-mics.php
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chess at Rittenhouse Square
+DTSTART:20270103T180000Z
+DTEND:20270103T220000Z
+DTSTAMP:20261228T021349Z
+UID:8c5403510cef81cd5f78@philly-events
+CATEGORIES:chess
+DESCRIPTION:Source: Your list
+LOCATION:Rittenhouse Square\, Rittenhouse Square\, Philadelphia\, PA
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Open mic: The Fallser Club
+DTSTART:20270103T230000Z
+DTEND:20270104T010000Z
+DTSTAMP:20261228T021349Z
+UID:ff01b1b1e1f9b36f8a83@philly-events
 CATEGORIES:open-mic
 DESCRIPTION:Source: Badslava comedy open mics\nhttps://badslava.com/philad
  elphia-open-mics.php
